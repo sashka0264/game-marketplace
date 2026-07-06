@@ -1,7 +1,7 @@
 <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_147_2072)">
-<ellipse cx="22" cy="12" rx="12" ry="5" fill="#4680C2"/>
-<foreignObject x="-40" y="-40" width="124" height="124"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(20px);clip-path:url(#bgblur_1_147_2072_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_i_147_2072)" data-figma-bg-blur-radius="40">
+<g filter="url(#blob_blur)"><ellipse cx="22" cy="12" rx="12" ry="5" fill="#4680C2"/></g>
+<g filter="url(#filter0_i_147_2072)">
 <circle cx="22" cy="22" r="22" transform="matrix(1 0 0 -1 0 44)" fill="white" fill-opacity="0.04"/>
 <circle cx="22" cy="22" r="22" transform="matrix(1 0 0 -1 0 44)" fill="url(#paint0_radial_147_2072)" fill-opacity="0.5" style="mix-blend-mode:soft-light"/>
 <circle cx="22" cy="22" r="21" transform="matrix(1 0 0 -1 0 44)" stroke="url(#paint1_linear_147_2072)" style="mix-blend-mode:soft-light" stroke-width="2"/>
@@ -37,5 +37,6 @@
 <clipPath id="clip0_147_2072">
 <rect width="44" height="44" rx="22" fill="white"/>
 </clipPath>
+<filter id="blob_blur" x="-40" y="-40" width="124" height="124" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
 </defs>
 </svg>

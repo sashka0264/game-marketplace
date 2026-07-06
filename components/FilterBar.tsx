@@ -44,7 +44,7 @@ export default function FilterBar({ onSellClick }: FilterBarProps) {
         <Dropdown
           placeholder="Способ доставки"
           options={deliveryOptions}
-          triggerClassName="w-[168px]"
+          triggerClassName="min-w-[168px]"
         />
 
         <button
